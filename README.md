@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ZilanHasnath/leet/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/ZilanHasnath/leet/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ZilanHasnath/leet/tree/master/0119-pascals-triangle-ii) |
+| [0219-contains-duplicate-ii](https://github.com/ZilanHasnath/leet/tree/master/0219-contains-duplicate-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/ZilanHasnath/leet/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/ZilanHasnath/leet/tree/master/0037-sudoku-solver) |
+| [0219-contains-duplicate-ii](https://github.com/ZilanHasnath/leet/tree/master/0219-contains-duplicate-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -65,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/ZilanHasnath/leet/tree/master/0037-sudoku-solver) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/ZilanHasnath/leet/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->

@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ZilanHasnath/leet/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/ZilanHasnath/leet/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/ZilanHasnath/leet/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ZilanHasnath/leet/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ZilanHasnath/leet/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ZilanHasnath/leet/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/ZilanHasnath/leet/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/ZilanHasnath/leet/tree/master/0088-merge-sorted-array) |
 ## Hash Table
@@ -77,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ZilanHasnath/leet/tree/master/0003-longest-substring-without-repeating-characters) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/ZilanHasnath/leet/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
